@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeviNET</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="icon" href="img/icons/internet_icon.png">
+
+    <!-- main font -->
+    <link rel="stylesheet" href="https://use.typekit.net/ynh7nah.css">
+
+    <!-- title font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Handjet:wght,ELSH@100..900,2&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <main>
+        <h1 id="title-box">
+            <span id="title">Welcome to Levi's Portfolio !</span>
+            <span id="subtitle">Welkom op Levi's Portfolio !</span>
+        </h1>
+
+        <h1 class="mobile-title-box" id="title-box">
+            <span id="title">Welcome to</span>
+            <span id="title">Levi's Portfolio !</span>
+            <span id="subtitle">Welkom op Levi's Portfolio !</span>
+        </h1>
+
+        <div id="button-box">
+            <a class="button" href="desktop.html" onclick="setLanguage('english')">
+                <img src="img/icons/english.png">
+                <div class="button-inside">
+                    <div class="button-text" data-language="english">Continue in English</div>
+                </div>
+            </a>
+
+            <a class="button" href="desktop.html" onclick="setLanguage('dutch')">
+                <img src="img/icons/dutch.png">
+                <div class="button-inside">
+                    <div class="button-text" data-language="dutch">Doorgaan in het Nederlands</div>
+                </div>
+            </a>
+        </div>
+    </main>
+</body>
+
+<script src="src/index.js"></script>
+</html>

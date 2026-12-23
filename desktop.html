@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LeviNET</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/desktop.css">
+    <link rel="icon" href="img/icons/internet_icon.png">
+
+    <!-- main font -->
+    <link rel="stylesheet" href="https://use.typekit.net/ynh7nah.css">
+</head>
+
+<body>
+    <main>
+        <!-- desktop navigation -->
+        <nav id="desktop-icons">
+            <a class="icon" onclick="showDiv('#window-profile')">
+                <img class="icon-image" src="img/icons/smiley.png" alt="smiley">
+                <p class="icon-text" data-language="english">profile</p>
+                <p class="icon-text" data-language="dutch">profiel</p>
+            </a>
+            <a class="icon" onclick="showDiv('#window-resume')">
+                <img class="icon-image" src="img/icons/cv2.png" alt="paper">
+                <p class="icon-text" data-language="english">resume</p>
+                <p class="icon-text" data-language="dutch">cv</p>
+            </a>
+            <a class="icon" onclick="loadPortfolio()">
+                <img class="icon-image" src="img/icons/folder.png" alt="folder">
+                <p class="icon-text" data-language="english">my work</p>
+                <p class="icon-text" data-language="dutch">mijn werk</p>
+            </a>
+        </nav>
+
+        <!-- profile window -->
+        <article id="window-profile">
+            <header class="window-header" id="window-profile-header">
+                <h1 class="window-heading-text" data-language="english">profile</h1>
+                <h1 class="window-heading-text" data-language="dutch">profiel</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-profile')">
+            </header>
+            <div id="window-profile-main">
+                <section id="window-profile-section1">
+                    <div id="window-profile-profile-box">
+                        <img id="window-profile-profilepicture" alt="girl in glasses and a baret"
+                            src="img/icons/pfp.png">
+                        <div id="window-profile-name-box">
+                            <h2 id="window-profile-name">
+                                @Levi
+                                <img class="pixelgif" alt="" src="img/gifs/speech.gif">
+                                <img class="pixelgif" alt="" src="img/gifs/screen.gif">
+                                <img class="pixelgif" alt="" src="img/gifs/bug.gif">
+                                <img class="pixelgif" alt="" src="img/gifs/cricket.gif">
+                                <img class="pixelgif" alt="" src="img/gifs/stars2.gif">
+                                <img class="pixelgif" alt="" src="img/gifs/ladybug.gif">
+                                <img class="pixelgif" alt="" src="img/gifs/rain.gif">
+                            </h2>
+                            <h3 id="window-profile-name-description" data-language="english">Multimedia designer</h3>
+                            <h3 id="window-profile-name-description" data-language="dutch">Multimedia ontwerper</h3>
+                        </div>
+                    </div>
+                    <div id="window-profile-status-box">
+                        <div id="window-profile-status">
+                            <h3 id="window-profile-status-title">
+                                #STATUS
+                            </h3>
+                            <div id="window-profile-status-text">
+                                <p data-language="english">
+                                    hi !! i'm levi :) i'm a 21 year old communications &
+                                    multimedia design student at han university in arnhem. i have broad interests and
+                                    skills
+                                    in the field, and am enthusiastic about education in particular.
+                                </p>
+                                <p data-language="dutch">
+                                    hi !! ik ben levi :) ik ben een 21 jaar oude communicatie & mutlimedia ontwerp
+                                    student aan de HAN in Arnhem.
+                                    Ik heb een brede interesse en skills in het veld, en ben in het bijzonder
+                                    geinteresseerd in educatie.
+                                </p>
+                                <p data-language="english">
+                                    find my portfolio and more information about me below
+                                </p>
+                                <p data-language="dutch">
+                                    je kan mijn portfolio en meer informatie over mij vinden hieronder
+                                </p>
+                            </div>
+                            <p id="window-profile-status-icon">✪</p>
+                        </div>
+                        <address id="window-profile-contact-box">
+                            <div class="window-profile-contact">
+                                <div id="window-profile-location-img-container">
+                                    <img id="window-profile-location-img" alt="location pin"
+                                        src="img/icons/locationpin.png">
+                                </div>
+                                <p id="window-profile-location-text" data-language="english">Arnhem, Netherlands</p>
+                                <p id="window-profile-location-text" data-language="dutch">Arnhem, Nederland</p>
+                            </div>
+                            <div class="window-profile-contact">
+                                <div id="window-profile-email-img-container">
+                                    <img id="window-profile-email-img" alt="envelope" src="img/icons/email.png">
+                                </div>
+                                <a id="window-profile-email-text"
+                                    href="mailto:lehhermans@gmail.com">lehhermans@gmailcom</a>
+                            </div>
+                        </address>
+                    </div>
+                </section>
+                <section id="window-profile-section2">
+                    <h3 id="window-profile-education-title" data-language="english">Education</h3>
+                    <h3 id="window-profile-education-title" data-language="dutch">Educatie</h3>
+                    <ol id="window-profile-education-content">
+                        <li id="window-profile-education-container1">
+                            <div class="window-profile-education-text">
+                                <p data-language="english">bcs communication & multimedia design</p>
+                                <p data-language="dutch">bcs communicatie & multimedia design</p>
+                                <p data-language="english">@ han university arnhem</p>
+                                <p data-language="dutch">@ han arnhem</p>
+                                <p data-language="english">2024 - now</p>
+                                <p data-language="dutch">2024 - heden</p>
+                            </div>
+                            <div class="window-profile-education-text-grey" data-language="english">
+                                propaedeutic year completed
+                            </div>
+                            <div class="window-profile-education-text-grey" data-language="dutch">
+                                propedeuse behaald
+                            </div>
+
+                        </li>
+                        <li id="window-profile-education-container2">
+                            <div class="window-profile-education-text">
+                                <p>bcs software engineering & business informatics</p>
+                                <p data-language="english">@ fontys university venlo</p>
+                                <p data-language="dutch">@ fontys hogeschool venlo</p>
+                                <p>2022 - 2024</p>
+                            </div><br>
+                        </li>
+                        <li id="window-profile-education-container3">
+                            <div class="window-profile-education-text">
+                                <p data-language="english">havo economics & society</p>
+                                <p data-language="dutch">havo economie & maatschappij</p>
+                                <p>@ dendron college horst</p>
+                                <p>2017 - 2022</p>
+                            </div>
+                            <div data-language="english" class="window-profile-education-text-grey">
+                                graduated
+                            </div>
+                            <div data-language="dutch" class="window-profile-education-text-grey">
+                                diploma behaald
+                            </div>
+                        </li>
+                    </ol>
+
+                </section>
+                <section id="window-profile-section3">
+                    <div id="window-profile-experience">
+                        <div id="window-profile-experience-box">
+                            <h3 data-language="english" id="window-profile-experience-title">
+                                Experience
+                            </h3>
+                            <h3 data-language="dutch" id="window-profile-experience-title">
+                                Ervaring
+                            </h3>
+                            <ol id="window-profile-experience-text-container">
+                                <li class="window-profile-experience-text">
+                                    <p>marketing team & eventworker</p>
+                                    <p>@ eduquation</p>
+                                    <p data-language="english">2026 - now</p>
+                                    <p data-language="dutch">2026 - heden</p>
+                                </li>
+                                <li class="window-profile-experience-text">
+                                    <p data-language="english">staffstudent council member</p>
+                                    <p data-language="dutch">opleidingscommisie lid</p>
+                                    <p data-language="english">@ han university</p>
+                                    <p data-language="dutch">@ han hogeschool</p>
+                                    <p data-language="english">2026 - now</p>
+                                    <p data-language="dutch">2026 - heden</p>
+                                </li>
+                                <li class="window-profile-experience-text">
+                                    <p data-language="english">class representative</p>
+                                    <p data-language="dutch">klassenvertegenwoordiger</p>
+                                    <p data-language="english">@ han university</p>
+                                    <p data-language="dutch">@ han hogeschool</p>
+                                    <p>2024 - 2025</p>
+                                </li>
+                                <li class="window-profile-experience-text">
+                                    <p data-language="english">tech support</p>
+                                    <p data-language="dutch">it-helpdesk</p>
+                                    <p>@ dendron college</p>
+                                    <p>2021 - 2022</p>
+                                </li>
+                                <li class="window-profile-experience-text">
+                                    <p data-language="english">gsa member</p>
+                                    <p data-language="dutch">gsa lid</p>
+                                    <p>@ dendron college</p>
+                                    <p>2020 - 2022</p>
+                                </li>
+                            </ol>
+                        </div>
+                        <div id="window-profile-links-box">
+                            <a class="window-profile-links-button-box" onclick="loadPortfolio()">
+                                <div class="window-profile-links-button">
+                                    <img class="window-profile-links-img" alt="folder" src="img/icons/folder.png">
+                                    <p data-language="english" class="window-profile-links-button-text">
+                                        My work
+                                    </p>
+                                    <p data-language="dutch" class="window-profile-links-button-text">
+                                        Mijn werk
+                                    </p>
+                                </div>
+                            </a>
+                            <a class="window-profile-links-button-box" onclick="showDiv('#window-resume')">
+                                <div class="window-profile-links-button">
+                                    <img class="window-profile-links-img" alt="paper" src="img/icons/cv2.png">
+                                    <p data-language="english" class="window-profile-links-button-text">
+                                        Resume
+                                    </p>
+                                    <p data-language="dutch" class="window-profile-links-button-text">
+                                        CV
+                                    </p>
+                                </div>
+                            </a>
+                        </div>
+                        <div id="window-profile-blinkies-box">
+                            <div class="window-profile-blinkies">
+                                <img id="blinkie-space" alt="" src="img/blinkies/space.gif">
+                                <img id="blinkie-loscamp" alt="" src="img/blinkies/loscamp.gif">
+                            </div>
+                            <div class="window-profile-blinkies">
+                                <img id="blinkie-error" alt="" src="img/blinkies/error.gif">
+                                <img id="blinkie-ladybugs" alt="" src="img/blinkies/ladybugs.gif">
+                            </div>
+                            <div class="window-profile-blinkies">
+                                <img id="blinkie-boyfriend" alt="" src="img/blinkies/boyfriend.gif">
+                                <img id="blinkie-paint" alt="" src="img/blinkies/paint.gif">
+                            </div>
+                        </div>
+
+                    </div>
+                    <div id="window-profile-skill-box">
+                        <ol id="window-profile-languages">
+                            <li class="window-profile-language">
+                                <img src="img/icons/dutch.png" alt="dutch flag">
+                                <div class="window-profile-language-text">
+                                    <p data-language="english">Dutch</p>
+                                    <p data-language="dutch">Nederalnds</p>
+                                    <p data-language="english">Native</p>
+                                    <p data-language="dutch">Moedertaal</p>
+                                </div>
+                            </li>
+                            <li class="window-profile-language">
+                                <img src="img/icons/english.png" alt="british flag">
+                                <div class="window-profile-language-text">
+                                    <p data-language="english">English</p>
+                                    <p data-language="dutch">Engels</p>
+                                    <p>C2</p>
+                                </div>
+                            </li>
+                            <li class="window-profile-language">
+                                <img src="img/icons/german.png" alt="german flag">
+                                <div class="window-profile-language-text">
+                                    <p data-language="english">German</p>
+                                    <p data-language="dutch">Duits</p>
+                                    <p>A2</p>
+                                </div>
+                            </li>
+                        </ol>
+                        <div id="window-profile-skills">
+                            <h3 id="window-profile-skills-title">
+                                Skills
+                            </h3>
+                            <div id="window-profile-skills-content">
+                                <div class="window-profile-skill">
+                                    <p class="window-profile-skill-text">design thinking</p>
+                                    <div class="window-profile-skills-stars">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                    </div>
+                                </div>
+                                <div class="window-profile-skill">
+                                    <p class="window-profile-skill-text">figma software</p>
+                                    <div class="window-profile-skills-stars">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                    </div>
+                                </div>
+                                <div class="window-profile-skill">
+                                    <p data-language="english" class="window-profile-skill-text">programming</p>
+                                    <p data-language="dutch" class="window-profile-skill-text">programmeren</p>
+                                    <div class="window-profile-skills-stars">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                    </div>
+                                </div>
+                                <div class="window-profile-skill">
+                                    <p class="window-profile-skill-text">affinity/adobe software</p>
+                                    <div class="window-profile-skills-stars">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                    </div>
+                                </div>
+                                <div class="window-profile-skill">
+                                    <p class="window-profile-skill-text">project management</p>
+                                    <div class="window-profile-skills-stars">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                    </div>
+                                </div>
+                                <div class="window-profile-skill">
+                                    <p class="window-profile-skill-text">basic web development</p>
+                                    <div class="window-profile-skills-stars">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="star" src="img/icons/star.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                        <img class="star-img" alt="empty star shape" src="img/icons/starempty.png">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <footer id="window-profile-footer">
+                    <img id="ladybug-divider" alt="" src="img/blinkies/ladybug_divider.gif">
+                    <div class="pagefooter">
+                        <hr>
+                        <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                        <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                    </div>
+                </footer>
+
+            </div>
+        </article>
+
+        <!-- resume window -->
+        <article id="window-resume">
+            <header class="window-header" id="window-resume-header">
+                <h1 data-language="english" class="window-heading-text">resume</h1>
+                <h1 data-language="dutch" class="window-heading-text">cv</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-resume')">
+            </header>
+            <div id="window-resume-main">
+                <section id="window-resume-container">
+                    <img data-language="english" id="window-resume-img" alt="resume"
+                        src="img/resume/cv_levi_hermans.png">
+                    <img data-language="dutch" id="window-resume-img" alt="resume"
+                        src="img/resume/cv_levi_hermans_nederlands.png">
+                    <div id="window-resume-content">
+                        <p data-language="english" id="window-resume-text">
+                            For privacy reasons I don't want certain information to be out on the web! To get the full
+                            resume with information like my phonenumber and address you can email me!
+                        </p>
+                        <p data-language="dutch" id="window-resume-text">
+                            Voor privacy redenen wil ik bepaalde informatie niet open op het web delen! Om de volledige
+                            versie van mijn CV te ontvangen, met informatie zoals mijn telefoonnummer en adres, kan je
+                            me emailen!
+                        </p>
+                        <a data-language="english" id="window-resume-text" class="window-resume-button"
+                            href="/img/resume/cv_levi_hermans.pdf" download>
+                            <p class="window-resume-button-text">Download</p>
+                        </a>
+                        <a data-language="dutch" id="window-resume-text" class="window-resume-button"
+                            href="/img/resume/cv_levi_hermans_nederlands.pdf" download>
+                            <p class="window-resume-button-text">Downloaden</p>
+                        </a>
+                        <a class="window-resume-button" href="mailto:lehhermans@gmail.com">
+                            <p data-language="english" class="window-resume-button-text">Request full version</p>
+                            <p data-language="dutch" class="window-resume-button-text">Volledige versie aanvragen</p>
+                        </a>
+                    </div>
+                </section>
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <div id="window-portfolio">
+            <header class="window-header" id="window-portfolio-header">
+                <h1 class="window-heading-text">portfolio</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-portfolio')">
+            </header>
+            <div id="window-portfolio-main">
+                <div id="portfolio-sortbar">
+                    <button id="sortbar-back-button" class="sortbar">
+                        <img id="sortbar-back-button-img" alt="left pointing chevron" src="img/icons/back.png"
+                            onclick="loadPortfolio()">
+                    </button>
+                    <a id="sortbar-categories-button" class="sortbar" onclick="loadPortfolio()">
+                        <img src="img/icons/sort.png" alt="grid of four squares">
+                        <p data-language="english" class="sortbar-text">show categories</p>
+                        <p data-language="dutch" class="sortbar-text">categoriën</p>
+                    </a>
+                    <a id="sortbar-projects-button" class="sortbar" onclick="loadAllPortfolio()">
+                        <img src="img/icons/sort.png" alt="grid of four squares">
+                        <p data-language="english" class="sortbar-text">show all projects</p>
+                        <p data-language="dutch" class="sortbar-text">alle projecten</p>
+                    </a>
+                </div>
+                <section id="window-portfolio-content">
+                    <a id="portfolio-folder-experience" class="window-portfolio-folder" onclick="loadExperience()">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">experience design</p>
+                    </a>
+                    <a id="portfolio-folder-graphic" class="window-portfolio-folder" onclick="loadGraphic()">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p data-language="english" class="portfolio-folder-title">graphic</p>
+                        <p data-language="dutch" class="portfolio-folder-title">grafisch</p>
+                    </a>
+                    <a id="portfolio-folder-interface" class="window-portfolio-folder" onclick="loadInterface()">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">user interface</p>
+                    </a>
+                    <a id="portfolio-folder-misc" class="window-portfolio-folder" onclick="loadMisc()">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">misc.</p>
+                    </a>
+                    <a id="portfolio-folder-vrijheids" class="window-portfolio-folder"
+                        onclick="showDiv('#window-vrijheids')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p data-language="english" class="portfolio-folder-title">freedom museum</p>
+                        <p data-language="dutch" class="portfolio-folder-title">vrijheids
+                            museum</p>
+                    </a>
+                    <a id="portfolio-folder-whitecube" class="window-portfolio-folder"
+                        onclick="showDiv('#window-whitecube')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">whitecube</p>
+                    </a>
+                    <!-- <a id="portfolio-folder-spreads" class="window-portfolio-folder">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">editoral spreads</p>
+                    </a> -->
+                    <a id="portfolio-folder-posters" class="window-portfolio-folder"
+                        onclick="showDiv('#window-history')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">design history posters</p>
+                    </a>
+                    <!-- <a id="portfolio-folder-assignments" class="window-portfolio-folder">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p data-language="english" class="portfolio-folder-title">school assignments</p>
+                        <p data-language="dutch" class="portfolio-folder-title">school verslagen</p>
+                    </a> -->
+                    <a id="portfolio-folder-eduquation" class="window-portfolio-folder"
+                        onclick="showDiv('#window-eduquation')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">eduquation</p>
+                    </a>
+                    <!-- <a id="portfolio-folder-tastebuds" class="window-portfolio-folder">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">tastebuds</p>
+                    </a> -->
+                    <a id="portfolio-folder-mars" class="window-portfolio-folder" onclick="showDiv('#window-ivm')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">mars vending machine</p>
+                    </a>
+                    <a id="portfolio-folder-wallet" class="window-portfolio-folder"
+                        onclick="showDiv('#window-idwallet')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">ID-wallet</p>
+                    </a>
+                    <!-- <a id="portfolio-folder-site" class="window-portfolio-folder">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">portfolio</p>
+                    </a> -->
+                    <a id="portfolio-folder-multitool" class="window-portfolio-folder"
+                        onclick="showDiv('#window-k3multitool')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p class="portfolio-folder-title">k3 multitool</p>
+                    </a>
+                    <a id="portfolio-folder-youtube" class="window-portfolio-folder"
+                        onclick="showDiv('#window-youtube')">
+                        <img class="portfolio-folder-img" src="img/icons/folder.png" alt="folder">
+                        <p data-language="english" class="portfolio-folder-title">youtube channel</p>
+                        <p data-language="dutch" class="portfolio-folder-title">youtube kanaal</p>
+                    </a>
+                </section>
+
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </div>
+
+        <article id="window-k3multitool" class="portfoliopage-window">
+            <header class="window-header" id="window-k3multitool-header">
+                <h1 class="window-heading-text">k3 multitool</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('#window-k3multitool')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p data-language="english" class="portfoliopages-text-heading">2nd semester CMD</p>
+                        <p data-language="dutch" class="portfoliopages-text-heading">2e semester CMD</p>
+                        <p data-language="english" class="portfoliopages-text">
+                            Halfway through the 2nd semester we had a free,
+                            ungraded assignment in a group of 5 where we could do whatever we wanted. As a guideline we
+                            got a imaginary stakeholder, a carpenter for our group, and an imaginary target audience,
+                            for our group adult fans of the Flemish music group k3.
+
+                            For this we ended up thinking up a ridiculous 'multi-tool' product, that we made an
+                            infomercial for. We set out to make something funny and explore an interesting glittery
+                            2000's infomercial style, which based on reactions from teachers and peers, we achieved.
+
+                            The entire process from getting the assignment to presenting it was 2 weeks. In this time we
+                            produced the entire video and worked on a small one page website to redirect to in a similar
+                            style. In this process I took part in thinking up the concept, making a mood board, partly
+                            designing the website, and I made some assets for the final video such as the fully equipped
+                            multitool. I also managed the project and acted as a production assistant during filming.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Halverwege het tweede semester kregen we een vrije,
+                            niet voor een cijfer tellende opdracht in een groep van vijf, waarbij we konden doen wat we
+                            wilden. Als richtlijn kregen we
+                            een fictieve stakeholder, een timmerman voor onze groep, en een fictieve doelgroep,
+                            namelijk volwassen fans van de Vlaamse muziekgroep K3.
+
+                            We hebben uiteindelijk een belachelijk 'multitool'-product bedacht, waarvoor we een
+                            infomercial hebben gemaakt. We wilden iets grappigs maken en een interessante,
+                            glitterachtige
+                            infomercialstijl uit de jaren 2000 verkennen, en afgaande op de reacties van docenten en
+                            medestudenten is dat gelukt.
+
+                            Het hele proces, van het ontvangen van de opdracht tot de presentatie ervan, duurde twee
+                            weken. In die tijd hebben we
+                            de volledige video geproduceerd en gewerkt aan een kleine website van één pagina waarnaar we
+                            konden doorverwijzen, in een vergelijkbare
+                            stijl. Tijdens dit proces heb ik meegewerkt aan het bedenken van het concept, het maken van
+                            een moodboard, het gedeeltelijk
+                            ontwerpen van de website, en heb ik enkele elementen voor de uiteindelijke video gemaakt,
+                            zoals de volledig uitgeruste
+                            multitool. Ik heb verder het project geleid, en tijdens de opnames als productieassistent
+                            gefungeerd.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-image-start">
+                        <iframe class="portofliopages-image" width="560" height="315"
+                            src="https://www.youtube.com/embed/N-tri7-6wmE?si=7Z2S23NPiKsTJYev"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <p data-language="english" class="portfoliopages-text">
+                            Final infomercial video
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Uiteindelijke infomercial video
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-image-end">
+                        <a href="https://2157349.portfolio.aimsites.nl/k3multitool/" target="_blank"><img
+                                class="portofliopages-image" alt="screenshot of the k3-multitool website"
+                                src="img/project_images/k3multitool/site.png"></a>
+                        <p class="portfoliopages-text-right">
+                            Website
+                        </p>
+                    </div>
+                </div>
+
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <article id="window-youtube" class="portfoliopage-window">
+            <header class="window-header" id="window-youtube-header">
+                <h1 class="window-heading-text" data-language="english">youtube channel</h1>
+                <h1 class="window-heading-text" data-language="dutch">youtube kanaal</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('#window-youtube')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p data-language="english" class="portfoliopages-text-heading">free time personal project</p>
+                        <p data-language="dutch" class="portfoliopages-text-heading">persoonlijk hobby project</p>
+                        <p data-language="english" class="portfoliopages-text">
+                            Already before I started studying CMD I liked to mess around
+                            with video an photography. From this interest came the idea to instead of taking pictures,
+                            filming parts of my holiday and editing these into a small compilation to look back at. I've
+                            done this a few more times afterwards, on holiday as well as just normal days of my life.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Al voordat ik met de opleiding CMD begon, hield ik ervan om wat te experimenteren
+                            met video en fotografie. Vanuit die interesse ontstond het idee om, in plaats van foto’s te
+                            maken,
+                            delen van mijn vakantie te filmen en deze te monteren tot een korte compilatie om op terug
+                            te kijken. Ik heb
+                            dit daarna nog een paar keer gedaan, zowel op vakantie als tijdens gewone dagen uit mijn
+                            leven.
+                        </p>
+                    </div>
+                </div>
+                <div class="portfoliopages-content-image-start">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/JHIAJhCzhWU?si=xJ80RDYlp_aqCoK7"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <p data-language="english" class="portfoliopages-text">
+                        Vlog of family holiday in UK
+                    </p>
+                    <p data-language="dutch" class="portfoliopages-text">
+                        Vlog van mijn familie vakantie in Engeland
+                    </p>
+                </div>
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <article id="window-idwallet" class="portfoliopage-window">
+            <header class="window-header" id="window-idwallet-header">
+                <h1 class="window-heading-text">ID-wallet</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-idwallet')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p data-language="english" class="portfoliopages-text-heading">3rd semester CMD</p>
+                        <p data-language="dutch" class="portfoliopages-text-heading">3e semester CMD</p>
+                        <p data-language="english" class="portfoliopages-text">
+                            In the 3rd semester we got assigned to make an ID-wallet
+                            application, accessible to as many people as possible. For this we made a mobile app
+                            prototype in Figma that we tested on different people, including people usually not super
+                            confident using mobile phones.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            In het derde semester kregen we de opdracht om een app voor een ID-wallet te ontwerpen,
+                            die voor zoveel mogelijk mensen toegankelijk zou moeten zijn. Hiervoor hebben we een
+                            prototype van een mobiele app
+                            gemaakt in Figma, dat we hebben getest bij verschillende mensen, waaronder mensen die niet
+                            zo
+                            zelfverzekerd zijn in het gebruik van mobiele telefoons.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-image-start">
+                        <img class="portfoliopages-img-full" alt="screenshot of ID-wallet figma design"
+                            src="img/project_images/ID-wallet/wallet.png">
+                    </div>
+                </div>
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <article id="window-eduquation" class="portfoliopage-window">
+            <header class="window-header" id="window-eduquation-header">
+                <h1 class="window-heading-text">eduquation</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-eduquation')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p data-language="english" class="portfoliopages-text-heading">
+                            part-time job in marketing & communication
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text-heading">
+                            part-time baan in marketing & communication
+                        </p>
+                        <p data-language="english" class="portfoliopages-text">
+                            In the middle of 2026 I started at EduQuation, a
+                            studentteam
+                            that aims to explain quantum physics through games. Usually at highschools as a fun
+                            guest
+                            lecture, but regularly also at other events or functions. Aside from being at these
+                            events
+                            to explain the games and quantum principles to vistors/participants I am also on the
+                            marketing & communications team. For this marketing team I have made different
+                            graphics and
+                            content for social media.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Halverwege 2026 ben ik begonnen bij EduQuation, een
+                            studententeam
+                            dat als doel heeft kwantumfysica uit te leggen aan de hand van spelletjes. Meestal op
+                            middelbare scholen in de vorm van een leuke
+                            gastles,
+                            maar ook regelmatig op andere evenementen of bijeenkomsten. Naast mijn aanwezigheid op deze
+                            evenementen
+                            om de spellen en kwantumprincipes aan bezoekers en deelnemers uit te leggen, maak ik ook
+                            deel uit van het
+                            marketing- en communicatieteam. Voor dit marketingteam heb ik diverse
+                            afbeeldingen en
+                            content voor sociale media gemaakt.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="calendar with doodles on it"
+                            src="img/project_images/eduquation/october_calendar.png">
+                        <p data-language="english" class="portfoliopages-text">Calendar of events in october, posted on
+                            linkedin &
+                            instagram
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">Evenementenkalender voor oktober,
+                            geplaatst op LinkedIn en
+                            Instagram
+                        </p>
+                    </div>
+                </div>
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <article id="window-ivm" class="portfoliopage-window">
+            <header class="window-header" id="window-ivm-header">
+                <h1 class="window-heading-text">mars vending machine</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-ivm')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p data-language="english" class="portfoliopages-text-heading">2nd semester CMD</p>
+                        <p data-language="dutch" class="portfoliopages-text-heading">2e semester CMD</p>
+                        <p data-language="english" class="portfoliopages-text">
+                            In the 2nd semester we got assigned to make an
+                            At the end of my second semester we got to work with a real client for the first
+                            time. Our products wouldn't be realized, but the contact with the client would be
+                            realistic. Our client for this project was X-ingredient, a company that makes
+                            products for big companies such as Mars. They asked us to make a screen design for
+                            Mars' interactive vending machine that would increase sales of their healthier or
+                            more eco-friendly products.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            In het tweede semester kregen we de opdracht om een
+                            Aan het einde van mijn tweede semester mochten we voor het eerst met een echte klant
+                            samenwerken.
+                            Onze producten zouden weliswaar niet daadwerkelijk worden gerealiseerd, maar het contact met
+                            de klant zou
+                            realistisch zijn. Onze klant voor dit project was X-ingredient, een bedrijf dat
+                            producten maakt voor grote bedrijven zoals Mars. Ze vroegen ons om een schermontwerp te
+                            maken voor
+                            de interactieve automaat van Mars, waarmee de verkoop van hun gezondere of
+                            milieuvriendelijkere producten zou stijgen.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half"
+                            alt="mock up of a startscreen interface design on a mars interactive vending machine"
+                            src="img/project_images/ivm/ivm_start.png">
+
+                        <p data-language="english" class="portfoliopages-text">
+                            For this we made a working interactive prototype in Figma that
+                            we
+                            tested with potential users.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Hiervoor hebben we een werkend interactief prototype gemaakt in Figma, dat
+                            we
+                            hebben getest met potentiële gebruikers.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half"
+                            alt="mock up of a vending machine interface design on a mars interactive vending machine"
+                            src="img/project_images/ivm/ivm_orderscreen.png">
+                        <img class="portfoliopages-img-half"
+                            alt="mock up of a map interface design on a mars interactive vending machine"
+                            src="img/project_images/ivm/ivm_map.png">
+                    </div>
+                </div>
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <article id="window-whitecube" class="portfoliopage-window">
+            <header class="window-header" id="window-whitecube-header">
+                <h1 class="window-heading-text">whitecube</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-whitecube')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p data-language="english" class="portfoliopages-text-heading">4th semester CMD
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text-heading">4e semester CMD
+                        </p>
+                        <p data-language="english" class="portfoliopages-text">
+                            For our personal project in the 4th semester we got assigned
+                            the 'whitecube' project. In this we had to combine micro-controllers with AR or VR (if
+                            possible, both). My concept for this was Pandora's box, where I translated this Greek myth
+                            to today's context through my personal love for the cyberpunk and divine machinery
+                            aesthetics.
+
+                            The concept for this project was a small box that would make sounds and vibrations, and when
+                            opened would slowly corrupt and change the world around the user wearing a pair of Mixed
+                            Reality glasses.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Voor ons individuele project in het vierde semester kregen we
+                            het 'whitecube'-project toegewezen. Hierbij moesten we microcontrollers combineren met AR of
+                            VR (het liefst beide). Mijn concept hiervoor was de doos van Pandora, waarbij ik deze
+                            Griekse mythe
+                            naar de hedendaagse context vertaalde via mijn persoonlijke voorliefde voor de cyberpunk- en
+                            divine machinery-
+                            esthetiek.
+
+                            Het concept voor dit project was een klein doosje dat geluiden en trillingen zou produceren
+                            en dat, wanneer
+                            het werd geopend, de wereld rondom de gebruiker die een Mixed
+                            Reality-bril droeg, langzaam zou verstoren en veranderen.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="moodboard"
+                            src="img/project_images/whitecube/moodboard.png">
+                        <p data-language="english" class="portfoliopages-text">
+                            The moodboard I made was the startingpoint for this idea
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Het moodboard dat ik heb gemaakt, vormde het uitgangspunt voor dit idee
+                        </p>
+                    </div>
+                    <p data-language="english" class="portfoliopages-text">
+                        I worked in Snapchat Lens Studio to make some prototypes for
+                        how I wanted the AR to look. I wanted these effects to kick in one by one, disturbing the
+                        world around the user bit by bit.
+                    </p>
+                     <p data-language="dutch" class="portfoliopages-text">
+                        Ik heb in Snapchat Lens Studio gewerkt om een aantal prototypes te maken van
+                        hoe ik de AR eruit wilde laten zien. Ik wilde dat deze effecten één voor één in werking zouden treden, waardoor de
+                        wereld rondom de gebruiker beetje bij beetje zou worden verstoord.
+                    </p>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-quart" alt="person with snapchat filter of pixelated face"
+                            src="img/project_images/whitecube/face.png">
+                        <img class="portfoliopages-img-quart" alt="hand with pixelating snapchat filter "
+                            src="img/project_images/whitecube/hand.png">
+                        <img class="portfoliopages-img-quart" alt="snapchat filter turn floor into circuitboard"
+                            src="img/project_images/whitecube/floor.png">
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="screenshot of unity with pixelated space"
+                            src="img/project_images/whitecube/vr.png">
+                        <p data-language="english" class="portfoliopages-text">
+                            I used Unity to build the VR application for the Meta Quest 2.
+                            Due to time constraint and lack of knowledge of the software I sadly didn't really get to
+                            work out my idea in Unity.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Ik heb Unity gebruikt om de VR-applicatie voor de Meta Quest 2 te bouwen.
+                            Vanwege tijdgebrek en een gebrek aan kennis van de software heb ik mijn idee helaas niet echt
+                            in Unity kunnen uitwerken.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <p data-language="english" class="portfoliopages-text">
+                            For my original idea I wanted a divine figure to appear in the
+                            VR world to question the user on their curiosity. This is the conceptart that I made for
+                            this figure in Affinity.
+                        </p>
+                         <p data-language="dutch" class="portfoliopages-text">
+                            Mijn oorspronkelijke idee was dat er een goddelijk figuur in de
+                            VR-wereld zou verschijnen om de gebruiker te ondervragen over hun nieuwsgierigheid. Dit is de conceptart die ik voor
+                            dit figuur in Affinity heb gemaakt.
+                        </p>
+                        <img class="portfoliopages-img-half" alt="cyberpunk angel"
+                            src="img/project_images/whitecube/angel.png">
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="box with circuitboards and wires"
+                            src="img/project_images/whitecube/box.png">
+                        <p data-language="english" class="portfoliopages-text">
+                            For the physical box I scavenged for e-waste such as broken
+                            calculators and old circuit boards to decorate the box with. In this box i also put my
+                            programmed Arduino and it's components, which through my choice of aesthetic fit right in as
+                            part of the decor.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Voor de fysieke doos heb ik in elektronisch afval gesnuffeld, zoals kapotte
+                            rekenmachines en oude printplaten, om de doos mee te versieren. In deze doos heb ik ook mijn
+                            geprogrammeerde Arduino en de bijbehorende onderdelen gestopt, die dankzij mijn esthetische keuze perfect passen als
+                            onderdeel van het decor.
+                        </p>
+                    </div>
+                </div>
+
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <article id="window-history" class="portfoliopage-window">
+            <header class="window-header" id="window-history-header">
+                <h1 class="window-heading-text">design history posters</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-history')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p data-language="english" class="portfoliopages-text-heading">1st semester CMD</p>
+                        <p data-language="dutch" class="portfoliopages-text-heading">1e semester CMD</p>
+                        <p data-language="english" class="portfoliopages-text">
+                            For a free assignment I studied various design styles
+                            throughout the history of graphic design. About each style I noted their background
+                            and
+                            influences, as well as key points about them and my personal thoughts on the style.
+                            I put
+                            these findings in a spread, together with examples of each style. Additionally I
+                            chose 4
+                            styles to make a poster about myself. This assignment was displayed at the end of
+                            semester
+                            show, where I won first prize for it.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Voor een vrije opdracht heb ik verschillende ontwerpstijlen bestudeerd
+                            door de geschiedenis van de grafische vormgeving heen. Van elke stijl heb ik de achtergrond
+                            en
+                            invloeden genoteerd, evenals de belangrijkste kenmerken en mijn persoonlijke mening over de stijl.
+                            Ik heb
+                            deze bevindingen verwerkt in een document, samen met voorbeelden van elke stijl. Daarnaast heb ik
+                            vier
+                            stijlen gekozen om een poster over mezelf te maken. Deze opdracht werd tentoongesteld tijdens de
+                            eindejaars
+                            tentoonstelling, waar ik er de eerste prijs mee heb gewonnen.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="poster in de style of wienerwerkstätte"
+                            src="img/project_images/designhistory/wienerwerkstaette.png">
+                        <p data-language="english" class="portfoliopages-text">
+                            This Wienerwerkstätte poster was made entirely in Adobe
+                            Illustrator. I made the drawings for this poster myself. I don't think of myself as
+                            a great
+                            illustrator but I'm very happy with how this poster came out.
+                        </p>
+                         <p data-language="dutch" class="portfoliopages-text">
+                            Deze poster van de Wienerwerkstätte is volledig gemaakt in Adobe
+                            Illustrator. Ik heb de tekeningen voor deze poster zelf gemaakt. Ik beschouw mezelf niet als
+                            een geweldige
+                            illustrator, maar ik ben erg blij met hoe deze poster is geworden.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <p data-language="english" class="portfoliopages-text">
+                            For the punk poster I mainly worked physically. For
+                            this poster
+                            I also used my own photographs, edited in Adobe Photoshop. I printed the edited
+                            photo's and
+                            assembled the rest of the poster physically. The pins in the poster, for example,
+                            are actual
+                            safety pins. This is a (somewhat poor) scan of the poster I made, for the end of
+                            semester
+                            show I displayed the actual physical poster.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Voor de punkposter heb ik vooral met de hand gewerkt. Voor
+                            deze poster
+                            heb ik ook mijn eigen foto's gebruikt, die ik in Adobe Photoshop heb bewerkt. Ik heb de bewerkte
+                            foto's afgedrukt en
+                            de rest van de poster met de hand in elkaar gezet. De spelden in de poster zijn bijvoorbeeld
+                            echte
+                            veiligheidsspelden. Dit is een (nogal slechte) scan van de poster die ik heb gemaakt voor de
+                            eindejaars
+                            tentoonstelling, waar ik de echte, fysieke poster heb tentoongesteld.
+                        </p>
+                        <img class="portfoliopages-img-half" alt="poster in a punk style"
+                            src="img/project_images/designhistory/punk.png">
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="poster in a psychedelic style"
+                            src="img/project_images/designhistory/psychedelic.png">
+                        <p data-language="english"  class="portfoliopages-text">
+                            For the psychedelics style I mainly worked in Adobe
+                            Illustrator. For the kaleidoscope I used my own photographs, edited in Adobe
+                            Photoshop.
+                        </p>
+                        <p data-language="dutch"  class="portfoliopages-text">
+                            Voor de psychedelische stijl heb ik voornamelijk in Adobe
+                            Illustrator gewerkt. Voor de kaleidoscoop heb ik mijn eigen fotos gebruikt, die ik in Adobe
+                            Photoshop heb bewerkt.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <p data-language="english" class="portfoliopages-text">
+                            This Swiss International poster was made entirely in
+                            Adobe
+                            InDesign.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Deze Swiss International poster is volledig gemaakt in
+                            Adobe
+                            InDesign.
+                        </p>
+                        <img class="portfoliopages-img-half" alt="poster in the style of swiss international"
+                            src="img/project_images/designhistory/swiss.png">
+                    </div>
+                    <div class="portfoliopages-content-image-end">
+                        <p data-language="english" class="portfoliopages-text-right">
+                            I made a spread talking about all my findings, including the posters I made in Adobe
+                            inDesign.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text-right">
+                            Ik heb een spread gemaakt waarin ik al mijn bevindingen heb beschreven, inclusief de posters die ik in Adobe
+                            InDesign heb gemaakt.
+                        </p>
+                        <img class="portfoliopages-img-full" alt="page of report about wienerwerkstätte style"
+                            src="img/project_images/designhistory/report.png">
+                    </div>
+                </div>
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <article id="window-vrijheids" class="portfoliopage-window">
+            <header class="window-header" id="window-vrijheids-header">
+                <h1 data-language="english" class="window-heading-text">freedom museum</h1>
+                <h1 data-language="dutch" class="window-heading-text">vrijheidsmuseum</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-vrijheids')">
+            </header>
+            <div class="window-portfoliopages-main">
+                <div class="portfoliopages-container">
+                    <div class="portfoliopages-content-top">
+                        <p  data-language="english" class="portfoliopages-text-heading">4th semester CMD</p>
+                        <p  data-language="dutch" class="portfoliopages-text-heading">4e semester CMD</p>
+                        <p data-language="english" class="portfoliopages-text">
+                            In my 4th semester of my study Communication &
+                            Multimedia design I got assigned to make a museum exhibition in a group of 3. This
+                            project came from Erfgoed Gelderland (Gelderland Herritage) and Vrijheidsmuseum
+                            Groesbeek (Freedom Museum Groesbeek), real life clients that we got to work for and
+                            get real feedback from. This project wouldn't necessarily be realised at the end,
+                            but it would be used for inspiration and research for the actual exposition they
+                            would be building around the topic. This topic being the works of 2 warpainters
+                            active in the Nijmegen area in and around the second world war. I was really excited
+                            to get started on this project as museums and education in general are a field that
+                            I'm very interested in, and really wanted to explore. After my bad experience in
+                            semester 2 working on a profit oriented project for Mars, I really started to look
+                            into what type of projects would fulfill me as a designer, and what field I would
+                            like to go into and this very quickly went into the direction of education. This
+                            semester was the perfect opportunity to discover if this really was something for
+                            me.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            In het vierde semester van mijn studie Communicatie &
+                            Multimediaontwerp kreeg ik de opdracht om in een groep van drie een museumtentoonstelling te maken. Dit
+                            project kwam van Erfgoed Gelderland en het Vrijheidsmuseum
+                            Groesbeek, echte opdrachtgevers waarvoor we mochten werken en
+                            waarvan we echte feedback kregen. Dit project zou uiteindelijk niet per se worden gerealiseerd,
+                            maar het zou wel dienen als inspiratiebron en ondergrond voor de daadwerkelijke tentoonstelling die zij
+                            rond dit thema zouden opzetten. Dit thema betreft het werk van twee oorlogsschilders
+                            die in de omgeving van Nijmegen actief waren tijdens en rond de Tweede Wereldoorlog. Ik had er echt zin in
+                            om aan dit project te beginnen, aangezien musea en onderwijs in het algemeen een vakgebied zijn waar
+                            ik erg in geïnteresseerd ben en dat ik heel graag wilde verkennen. Na mijn slechte ervaring in
+                            het tweede semester, toen ik aan een winstgericht project voor Mars werkte, ben ik me echt gaan verdiepen
+                            in wat voor soort projecten mij als ontwerper voldoening zouden geven, en in welke richting ik
+                            me graag zou willen ontwikkelen, en al snel kwam ik uit bij het onderwijs. Dit
+                            semester was de perfecte gelegenheid om te ontdekken of dit echt iets voor
+                            mij was.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="render of museumexposition"
+                            src="img/project_images/vrijheidsmuseum/expositie_bovenaanzicht.png">
+                        <p data-language="english" class="portfoliopages-text">
+                            For this project we ended up designing the entire
+                            exhibition. Of this we made a 3D model to show at the presentation. I did this using
+                            the game Paralives, as I was familiar with it and an easy way to illustrate the idea
+                            we had thought of.
+                        </p>
+                        <p data-language="dutch" class="portfoliopages-text">
+                            Voor dit project hebben we uiteindelijk de hele
+                            tentoonstelling ontworpen. Hiervan hebben we een 3D-model gemaakt om tijdens de presentatie te laten zien. Ik heb dit gedaan met behulp van
+                            het spel Paralives, omdat ik daar vertrouwd mee was en het een makkelijke manier was om het idee
+                            dat we hadden bedacht te illustreren.
+                        </p>
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <p data-language="english" class="portfoliopages-text">
+                            Most of the time prototyping we spent making a
+                            lifesized version of the 'experience box'. We really wanted to test how the
+                            atmosphere created in this room affected the user, as this was something we found
+                            during research as a point where the user would lose interest. We worked out a
+                            concept for 6 of these rooms. Each would have a backlit print of a painting and a
+                            soundscape playing, with a button to start a voiceover of 'the painter' talking
+                            about the atmosphere of the painting. Additionally these rooms would have lighting
+                            effects, particular smells, or movement (a fan for example) to stimulate the sense
+                            of touch.
+                        </p>
+                         <p data-language="dutch" class="portfoliopages-text">
+                            Het grootste deel van de tijd die we aan prototyping hebben besteed, hebben we gebruikt voor het maken van een
+                            levensgrote versie van de 'experience box'. We wilden heel graag testen hoe de
+                            sfeer die in deze ruimte werd gecreëerd, de gebruiker beïnvloedde, aangezien dit iets was wat we
+                            tijdens het onderzoek hadden ontdekt als een moment waarop de gebruiker zijn interesse zou verliezen. We hebben een
+                            concept uitgewerkt voor zes van deze ruimtes. In elke ruimte zou een verlichte afdruk van een schilderij te zien zijn en zou er een
+                            soundscape te horen zijn, met een knop om een voice-over af te spelen waarin 'de schilder' vertelt
+                            over de sfeer van het schilderij. Daarnaast zouden deze ruimtes voorzien zijn van
+                            lichteffecten, specifieke geuren of beweging (bijvoorbeeld een ventilator) om het
+                            tastzintuig te prikkelen.
+                        </p>
+                        <img class="portfoliopages-img-half" alt="box with painting inside"
+                            src="img/project_images/vrijheidsmuseum/foto_experiencebox.jpeg">
+                    </div>
+                    <div class="portfoliopages-content-textblock">
+                        <img class="portfoliopages-img-half" alt="online drawing game"
+                            src="img/project_images/vrijheidsmuseum/drawing.png">
+                        <div class="portfoliopages-text">
+                            <p data-language="english">
+                                Lastly we made a high fidelity prototype of a painting
+                                game, comparable to popular games such as Gartic Phone.
+                                This prototype is playable in the browser, ideally on a touchscreen device.
+                            </p>
+                            <p data-language="dutch">
+                                Tot slot hebben we een high fidelity prototype gemaakt van een
+                                teken-spel, vergelijkbaar met populaire spellen zoals Gartic Phone.
+                                Dit prototype is speelbaar in de browser, bij voorkeur op een apparaat met touchscreen.
+                            </p>
+
+
+                            <a class="portfoliopages-button" target="_blank"
+                                href="https://2151366.portfolio.aimsites.nl/vrijheidsmuseum/">
+                                <p data-language="english" class="portfoliopages-button-text">Painting game</p>
+                                <p data-language="dutch" class="portfoliopages-button-text">Teken game</p>
+                            </a>
+                        </div>
+
+                    </div>
+                    <div data-language="english" class="portfoliopages-text">To showcase our concept we made a pitchvideo to show at the
+                        final presentation.
+                    </div>
+                    <div data-language="dutch" class="portfoliopages-text">Om ons concept te presenteren, hebben we een pitchvideo gemaakt om te laten zien tijdens de
+                        eindpresentatie.
+                    </div>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/S90LWLX_G24?si=8nIjYTDA4WeT_e4t"
+                        title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <div class="portfoliopages-content-textblock">
+                        <p  data-language="english" class="portfoliopages-text">
+                            A poster showcasing our work was featured at the 2026
+                            Gelderse Landdag, where we got to present what we worked on.
+                        </p>
+                        <p  data-language="dutch" class="portfoliopages-text">
+                           Een poster over ons werk was te zie op de Gelderse Landdag 2026, waar we konden presenteren waar we aan gewerkt hebben in dit semester.
+                        </p>
+                        <img class="portfoliopages-img-half" alt="poster showcasing project"
+                            src="img/project_images/vrijheidsmuseum/landdag.jpeg">
+                    </div>
+                </div>
+
+                <footer class="pagefooter">
+                    <hr>
+                    <p data-language="english" class="pagefooter-text">last update 27/11/26 - 09:23 AM</p>
+                    <p data-language="dutch" class="pagefooter-text">laatst geupdate 27/11/26 - 09:23 AM</p>
+                </footer>
+            </div>
+        </article>
+
+        <div id="window-logout">
+            <header class="window-header" id="window-logout-header">
+                <h1 data-language="english" class="window-heading-text">log out?</h1>
+                <h1 data-language="dutch" class="window-heading-text">uitloggen?</h1>
+                <img class="closebutton-img" src="img/icons/closebutton.png" alt="close button"
+                    onclick="hideDiv('window-logout')">
+            </header>
+            <div id="window-logout-main">
+                <div id="window-logout-container">
+                    <div id="window-logout-content">
+                        <p data-language="english" id="window-logout-text">Do you want to go back to the start screen?</p>
+                        <p data-language="dutch" id="window-logout-text">Wil je terug gaan naar het startscherm?</p>
+                        <div id="window-logout-button-box">
+                            <a class="window-logout-button" href="index.html">
+                                <div data-language="english" class="window-logout-button-text" id="button-text-underline">Yes, back to
+                                    start
+                                </div>
+                                <div data-language="dutch" class="window-logout-button-text" id="button-text-underline">Ja, terug naar het startscherm
+                                </div>
+                            </a>
+                            <a class="window-logout-button" onclick="hideDiv('window-logout')">
+                                <div data-language="english" class="window-logout-button-text">No, stay here</div>
+                                <div data-language="dutch" class="window-logout-button-text">Nee, hier blijven</div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="page-footer">
+        <a id="footer-button" onclick="showDiv('#window-logout')">
+            <img id="footer-icon" alt="globe" src="img/icons/internet_icon.png">
+            <div id="footer-text">LeviNET</div>
+        </a>
+    </footer>
+    <script src="src/main.js"></script>
+</body>
+</html>
